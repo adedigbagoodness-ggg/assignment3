@@ -1,0 +1,23 @@
+a{
+    color: blue;
+    
+} 
+h1{ color: blue;
+    margin-left: 20%;
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+.body{
+    background-color: rgb(21, 234, 249);
+}
+img{
+    float: left;
+}
+.class{
+    text-align: center;
+}
+h3{
+    text-align: center;
+}
